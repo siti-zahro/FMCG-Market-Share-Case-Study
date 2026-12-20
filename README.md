@@ -38,7 +38,17 @@ If you lost progress, close any open reports and load 1_2_growth_calculations.xl
 4. Filter on HealthMax as a supplier.
 
 ### RESULT
-<img width="337" height="590" alt="{5388B45C-4AE8-4515-80E7-D0BF952F58CE}" src="https://github.com/user-attachments/assets/94afb4d9-a473-485b-9860-c554cc2e9877" />   
-<img width="330" height="127" alt="{78D71CE9-F1B1-4FA7-ACC1-B76174294342}" src="https://github.com/user-attachments/assets/e699e8e2-450b-4536-8046-14f1b8ec02ca" />
+<img width="268" height="638" alt="{BD925475-345A-4D5D-B8C4-E3600E4DF9E2}" src="https://github.com/user-attachments/assets/edf0a7ae-b60a-48be-bbc2-4c7fbe73b0ea" />
+   
+<img width="241" height="367" alt="{379DA297-4EB2-45AF-BF6D-6C4E2A7C9066}" src="https://github.com/user-attachments/assets/a862e0a9-740c-4104-add8-2c8c8174c6d0" />
+
 
 2. Change the displayed values to growth numbers compared to the previous year by right-clicking the values in the PivotTable and using the Show Values As section.
+### RESULT
+<img width="269" height="608" alt="{391C3010-BA53-4BAC-8028-44339F09A98D}" src="https://github.com/user-attachments/assets/0bb65b1f-9983-43fe-9b2e-4659d63f6a40" />
+
+3. We only have 3 months of data for 2023, so it doesn't make sense to compare it to 2022. Hide 2023 in your pivot table.
+   <img width="268" height="611" alt="{84976585-469F-4F96-A01B-002BD0880F6E}" src="https://github.com/user-attachments/assets/7c095643-20b2-4f38-888e-eb8df888e4ff" />
+
+4. In which year did HealthMax realize its strongest growth?
+<img width="243" height="330" alt="{5CAF8B22-C84C-45F7-B084-7BF9B9028082}" src="https://github.com/user-attachments/assets/8dd69baa-ab0f-47fd-b9ad-62f0e70166d5" />
