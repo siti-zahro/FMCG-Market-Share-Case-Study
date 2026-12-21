@@ -38,7 +38,8 @@ For working locally, you can download all the course datasets from [here](https:
    <img width="97" height="103" alt="{F3295635-5A65-4AFA-9D3E-587B5DB76F6F}" src="https://github.com/user-attachments/assets/3fbeabaf-dd40-4bf3-b3e4-e779f4c92d44" />
 
 ## Exercise 2: Year-over-year growth
-**HealthMax**'s management wants to know how their brands evolved over the last couple of years. Your job is to calculate the year-over-year growth per brand.   
+**HealthMax**'s management wants to know how their brands evolved over the last couple of years.   
+Your job is to calculate the year-over-year growth per brand.   
 You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
 *If you lost progress, close any open reports and load `1_2_growth_calculations.xlsx` from the Workbooks folder.*
 
