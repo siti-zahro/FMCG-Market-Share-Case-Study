@@ -7,26 +7,28 @@ You will calculate Key Performance Indicators (KPIs) such as market share and va
 
 ## Exercise 1: Investigating the dataset
 You are the Category Manager for the company **HealthMax**, market leader in the shampoo industry.   
-You are being asked to analyze the available market and to come with actionable insights to grow the business.   
+You are being asked to analyze the available market and to come with actionable insights to grow the business.
+<br><br>
 The first step of every analysis is to do a sense-check of the dataset.   
+<br><br>
 You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
 For working locally, you can download all the course datasets from [here](https://assets.datacamp.com/production/repositories/6336/datasets/cd0be9d7a06fa0645b4ecee032bb96aacc5ecd68/Case%20Study_%20Net%20Revenue%20Management%20in%20Excel.pdf).
 
 ### INSTRUCTION
-1. - Import dataset_shampoo.csv from the Datasets folder.
+1. - Import `dataset_shampoo.csv` from the `Datasets` folder.
    - Rename the worksheet to "External Data".
    <br><br>
    <img width="886" height="641" alt="{6A73C333-D8DD-4802-87AA-E84832F29BB1}" src="https://github.com/user-attachments/assets/a528e33a-b32a-4c49-b162-482bdf4b6c7c" />
 
-2. Note that every line contains the unit and value sales for a Brand, sold in a specific Region, during a specific Month and Year.   
-   Every brand belongs to only one Subcategory and only one Supplier.   
-   Apparently, there is a hardcoded dollar sign ($) in the monthly sales values, which are in the Values Month column.   
+2. Note that every line contains the unit and value sales for a `Brand`, sold in a specific `Region`, during a specific `Month` and `Year`.   
+   Every brand belongs to only one `Subcategory` and only one `Supplier`.   
+   Apparently, there is a hardcoded dollar sign ($) in the monthly sales values, which are in the `Values Month` column.   
    - Remove the dollar signs.
    - Reformat the column into currency formatting.
    <br><br>
    <img width="889" height="647" alt="{EFB367FC-CF46-4634-95A9-25B188D535E2}" src="https://github.com/user-attachments/assets/2b350aad-0fc0-41a4-84a6-4f6a0ba05a11" />
 
-3. - Create a PivotTable to make an overview of the different Brands per Supplier.
+3. - Create a PivotTable to make an overview of the different `Brands` per `Supplier`.
    - Rename the new worksheet to "Brands per Supplier".
    <br><br>
    <img width="355" height="643" alt="{49714031-1BEB-4939-BC30-BC7B6BDB8E3E}" src="https://github.com/user-attachments/assets/c60108fe-5889-42ef-ae55-74769aee8aa5" />
