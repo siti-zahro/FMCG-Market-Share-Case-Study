@@ -75,19 +75,19 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
    You can calculate the YTD numbers by using a `SUMIFS()` function:
    - Use `Units Month` as a sum range.
    - Add the column `Brand` as the first criteria_range and then the first cell in the column `Brand` as the criterium.
-   - Repeat the previous step for the columns `Region` and `Year`.
-   =SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year])
+   - Repeat the previous step for the columns `Region` and `Year`.   
+   `=SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year])`
 <br><br>
    <img width="974" height="613" alt="{37692753-6A41-4BDB-93D8-AF317FC2164F}" src="https://github.com/user-attachments/assets/0000affd-033d-43e5-bf9f-caefbfa1ac7c" />
 
-3. Add `Month` as the last criteria_range to filter for YTD numbers to the `SUMIFS()` you just created. Your final criterium should look like this: `"<="&[____]`.
-   =SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month])
+3. Add `Month` as the last criteria_range to filter for YTD numbers to the `SUMIFS()` you just created. Your final criterium should look like this: `"<="&[____]`.   
+   `=SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month])`
    <br><br>
    <img width="980" height="615" alt="{055EF361-E2FA-4D89-AD48-D16010306A7C}" src="https://github.com/user-attachments/assets/73757832-0610-42ec-a4ba-b2d13b420515" />
 
 4. - Create a new column in your table and calculate the `Values YTD` using again the `SUMIFS()` formula.
-   - Reformat the column into currency formatting.
-   =SUMIFS(I:I,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month])
+   - Reformat the column into currency formatting.   
+   `=SUMIFS(I:I,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month])`
 <br><br>
    <img width="1080" height="614" alt="{5E37B347-0EE4-43D7-9440-28AFF02CB533}" src="https://github.com/user-attachments/assets/768c9891-c0de-4b62-ac60-af7433553f70" />
 
@@ -121,18 +121,18 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
 
 2. Calculate the `Units MAT` by using the reusing the calculated `Units YTD` and adding the remaining values with another `SUMIFS()` function.
    Your new `SUMIFS()` function should sum up the corresponding values for the months of the previous year that are still included in your current MAT.
-   `Units MAT = ____ + SUMIFS(____,____,____,____,____,F:F,[@Year]-1,G:G,">"&____)`
-   =SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])
+   `Units MAT = ____ + SUMIFS(____,____,____,____,____,F:F,[@Year]-1,G:G,">"&____)`   
+   `=SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])`
    <br><br>
    <img width="789" height="620" alt="{5BC33071-C761-431E-BB11-0FF0B06D1430}" src="https://github.com/user-attachments/assets/eb9e2041-7e59-4be8-86b1-f62b5da7f8e4" />
 
-3. Create a new column in your table and calculate the `Values MAT`.
-   =SUMIFS(I:I,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])
+3. Create a new column in your table and calculate the `Values MAT`.   
+   `=SUMIFS(I:I,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])`
    <br><br>
    <img width="889" height="612" alt="{FC2ABB20-0410-4090-B703-65859915FDEA}" src="https://github.com/user-attachments/assets/e7bddb90-2bd1-45b0-8372-4f0249764aa0" />
 
-4. Manually verify in the first rows of your dataset if your calculated `Units MAT` and `Values MAT` are correct.
-   =SUM(H2:H13)-dataset_shampoo[@[Units Month]]+H14   -->   139.650 - 11.560 + 9.280 = 137.370
+4. Manually verify in the first rows of your dataset if your calculated `Units MAT` and `Values MAT` are correct.   
+   `=SUM(H2:H13)-dataset_shampoo[@[Units Month]]+H14`   -->   139.650 - 11.560 + 9.280 = 137.370
 
 5. Calculate the total turnover (revenue) of the total shampoo category using a PivotTable using the MAT values you calculated.
    Make sure you only show the latest MAT values (March 2023).   
