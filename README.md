@@ -1,4 +1,4 @@
-<img width="1080" height="614" alt="{5E37B347-0EE4-43D7-9440-28AFF02CB533}" src="https://github.com/user-attachments/assets/d515b443-3e99-4a63-8577-bc35907f4c95" /><img width="1082" height="614" alt="{9FC7FA8D-C69E-415C-A81C-49EE8035B832}" src="https://github.com/user-attachments/assets/310b2220-5697-49bf-b02a-efef2f1546fa" /><img width="1082" height="614" alt="{9FC7FA8D-C69E-415C-A81C-49EE8035B832}" src="https://github.com/user-attachments/assets/1ac4ee2c-e409-4900-a5ce-dcdac51f4a37" /><img width="980" height="615" alt="{055EF361-E2FA-4D89-AD48-D16010306A7C}" src="https://github.com/user-attachments/assets/5dfe0df1-f66a-41c5-9a88-2f3a763f8023" /># Net Revenue Management: Case Study
+<img width="777" height="161" alt="image" src="https://github.com/user-attachments/assets/83a4edc2-46fc-41d6-b653-5ef8f7e7c70a" /># Net Revenue Management: Case Study
 Excel project by DataCamp
 
 ## Exercise 1: Investigating the dataset
@@ -89,3 +89,30 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
      ...
 
 6. What are the YTD value sales for RedRose in 07/2018 for the central region? $452,940
+
+## Exercise 4: Moving Annual Total
+You calculated the YTD values in the previous exercise but would also like to look at a longer period than YTD.   
+Let's calculate the Moving Annual Total (MAT) for all the dataset points in this exercise.   
+Reminder: MAT is the sum of the latest 12 months.   
+Table covering the months that are included in the MAT calculation   
+<img width="777" height="161" alt="image" src="https://github.com/user-attachments/assets/0eae7d81-6858-49d4-8ca5-56850a3c5184" />   
+
+You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
+*If you lost progress, close any open reports and load `1_4_moving_annual_total.xlsx` from the Workbooks folder.*
+
+### Instructions
+1. Go back to the `External Data` tab and add a new column to the table, call it "Units MAT".
+   <img width="950" height="640" alt="{57DB2DD3-6B80-4EA5-89E0-D5D8A8DA6B9D}" src="https://github.com/user-attachments/assets/af7290fc-7351-42a6-9651-ac35fcfe9291" />
+
+2. Calculate the `Units MAT` by using the reusing the calculated `Units YTD` and adding the remaining values with another `SUMIFS()` function.
+   Your new `SUMIFS()` function should sum up the corresponding values for the months of the previous year that are still included in your current MAT.
+   `Units MAT = ____ + SUMIFS(____,____,____,____,____,F:F,[@Year]-1,G:G,">"&____)`
+   =SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])
+   <img width="789" height="620" alt="{5BC33071-C761-431E-BB11-0FF0B06D1430}" src="https://github.com/user-attachments/assets/eb9e2041-7e59-4be8-86b1-f62b5da7f8e4" />
+
+3. Create a new column in your table and calculate the `Values MAT`.
+   =SUMIFS(I:I,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])   
+   <img width="889" height="612" alt="{FC2ABB20-0410-4090-B703-65859915FDEA}" src="https://github.com/user-attachments/assets/e7bddb90-2bd1-45b0-8372-4f0249764aa0" />
+
+4. Manually verify in the first rows of your dataset if your calculated `Units MAT` and `Values MAT` are correct.
+   
