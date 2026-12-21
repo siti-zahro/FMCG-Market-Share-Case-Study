@@ -99,6 +99,7 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
    <img width="1080" height="614" alt="{5E37B347-0EE4-43D7-9440-28AFF02CB533}" src="https://github.com/user-attachments/assets/768c9891-c0de-4b62-ac60-af7433553f70" />
 
 5. Manually verify in the first rows of your dataset whether your calculated `Units YTD` and `Values YTD` are correct.   
+
    Units YTD:   
    - 11560   +   10750 = 22,310
    - 22310   +   11020 = 33,330   
