@@ -1,4 +1,4 @@
-<img width="777" height="161" alt="image" src="https://github.com/user-attachments/assets/83a4edc2-46fc-41d6-b653-5ef8f7e7c70a" /># Net Revenue Management: Case Study
+# Net Revenue Management: Case Study
 Excel project by DataCamp
 
 ## Exercise 1: Investigating the dataset
