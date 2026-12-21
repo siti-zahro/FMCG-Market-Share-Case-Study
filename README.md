@@ -1,6 +1,10 @@
 # Net Revenue Management: Case Study [ON GOING]
 Excel project by DataCamp
 
+## Fast Moving Consumer Goods
+In the first chapter, you will be working as a category manager for Healthmax, a FMCG company active in the shampoo business.   
+You will calculate Key Performance Indicators (KPIs) such as market share and value growth on various time dimensions such as year-to-date (YTD) and moving annual total (MAT).
+
 ## Exercise 1: Investigating the dataset
 You are the Category Manager for the company **HealthMax**, market leader in the shampoo industry.   
 You are being asked to analyze the available market and to come with actionable insights to grow the business.   
@@ -171,3 +175,25 @@ If you lost progress, close any open reports and load `1_5_market_share.xlsx` fr
    - Hide all field values on the chart.
    <br><br>
    <img width="796" height="592" alt="{288DCA63-AD84-4A47-8283-38B691E9D1A2}" src="https://github.com/user-attachments/assets/bc3b5320-ab7e-4ed6-841e-20e245c9a7cf" />
+
+5. Add a slicer to see if the market share evolution of the brands is different in different regions of the country.
+   <br><br>
+   <img width="1015" height="591" alt="{22771730-812D-4D69-9663-7820CAE32221}" src="https://github.com/user-attachments/assets/e8023f7f-9af9-47fe-b8f9-80ea8d59d216" />
+
+6. HealthMax owns Starbust and Shinez. In which region does Starbust have the biggest market share in 2023? South
+   <br><br>
+   <img width="1016" height="579" alt="{62C44264-24CA-413F-8FA1-BF2B82862450}" src="https://github.com/user-attachments/assets/a5b4aab7-7488-42a0-81ec-f75420636e62" />
+
+## New strategy implementation
+Your biggest competitor, FreshCo Industries, decided to stop their TV advertisements as from January 2023 and shift all investments to digital advertising. In March 2023 you see that:
+- Their monthly market share is 26%
+- Their YTD market share is 28%
+- Their MAT market share is 30%
+Would you, assuming that everything else stayed the same, recommend your management to also switch all investments from TV advertising to digital advertising?
+Tip: understanding how the percentages change over time will help you solve this problem.
+
+### Answer:   
+No, the new strategy is not working well for FreshCo Industries.
+MAT values look at values of the last 12 months, or from April 2022 to March 2023.   
+Their market share over that period is 30%, but both YTD an monthly values are lower: 28% and 26%, meaning their market share is declining.   
+It is therefore not a good idea to shift all investments to digital advertising.
