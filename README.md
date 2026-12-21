@@ -138,7 +138,7 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
 3. Create a new column in your table and calculate the `Values MAT`.   
    `=SUMIFS(I:I,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])`
    <br><br>
-   <img width="889" height="612" alt="{FC2ABB20-0410-4090-B703-65859915FDEA}" src="https://github.com/user-attachments/assets/e7bddb90-2bd1-45b0-8372-4f0249764aa0" />
+   <img width="1211" height="616" alt="{A2E49EE5-B886-481C-9380-E5184FD016C2}" src="https://github.com/user-attachments/assets/60947399-9077-4eff-b51c-473c83d60c59" />
 
 4. Manually verify in the first rows of your dataset if your calculated `Units MAT` and `Values MAT` are correct.   
    `=SUM(H2:H13)-dataset_shampoo[@[Units Month]]+H14`   -->   139.650 - 11.560 + 9.280 = 137.370
@@ -183,11 +183,11 @@ If you lost progress, close any open reports and load `1_5_market_share.xlsx` fr
 
 5. Add a slicer to see if the market share evolution of the brands is different in different regions of the country.
    <br><br>
-   <img width="1015" height="591" alt="{22771730-812D-4D69-9663-7820CAE32221}" src="https://github.com/user-attachments/assets/e8023f7f-9af9-47fe-b8f9-80ea8d59d216" />
+   <img width="794" height="587" alt="{4A7D5EAA-CD21-4B97-A0FD-136E083218E2}" src="https://github.com/user-attachments/assets/54cebb92-e670-40ed-b21a-61cfe8d0d631" />
 
 6. HealthMax owns Starbust and Shinez. In which region does Starbust have the biggest market share in 2023? South
    <br><br>
-   <img width="1016" height="579" alt="{62C44264-24CA-413F-8FA1-BF2B82862450}" src="https://github.com/user-attachments/assets/a5b4aab7-7488-42a0-81ec-f75420636e62" />
+   <img width="802" height="591" alt="{3F194A08-D6FE-4AE5-AF74-98F475C41177}" src="https://github.com/user-attachments/assets/5de9ccb5-605f-4cc8-96ca-2ecd6035468c" />
 
 ## New strategy implementation
 Your biggest competitor, FreshCo Industries, decided to stop their TV advertisements as from January 2023 and shift all investments to digital advertising. In March 2023 you see that:
