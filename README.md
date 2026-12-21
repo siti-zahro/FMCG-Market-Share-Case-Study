@@ -10,8 +10,7 @@ You are the Category Manager for the company **HealthMax**, market leader in the
 You are being asked to analyze the available market and to come with actionable insights to grow the business.
 <br><br>
 The first step of every analysis is to do a sense-check of the dataset.
-<br><br>
-You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
+<br><br>  
 Resource datasets can be downloaded from [here](https://assets.datacamp.com/production/repositories/6336/datasets/cd0be9d7a06fa0645b4ecee032bb96aacc5ecd68/Case%20Study_%20Net%20Revenue%20Management%20in%20Excel.pdf).
 
 ### INSTRUCTION
@@ -40,7 +39,7 @@ Resource datasets can be downloaded from [here](https://assets.datacamp.com/prod
 ## Exercise 2: Year-over-year growth
 **HealthMax**'s management wants to know how their brands evolved over the last couple of years.   
 Your job is to calculate the year-over-year growth per brand.   
-You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
+  
 *If you lost progress, close any open reports and load `1_2_growth_calculations.xlsx` from the Workbooks folder.*
 
 ### INSTRUCTION
@@ -69,7 +68,7 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
 The dataset contains unit and value sales per month for all years from 2018 to 2023.   
 You would however like to look at different time periods to calculate your KPI's.   
 Let's calculate the Year-To-Date (YTD) for all the dataset points in this exercise.   
-You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
+ 
 *If you lost progress, close any open reports and load `1_3_year-to-date.xlsx` from the Workbooks folder.*
 
 ### INSTRUCTION
@@ -154,8 +153,6 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
 ## Exercise 5: Market Share
 You just calculated the size of the total annual category, let's now try to identify the market share of the biggest players on the market.   
 We'd like to create a graph to see how our brands evolved over the years and see if there are regional differences.   
-
-You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.
 
 If you lost progress, close any open reports and load `1_5_market_share.xlsx` from the Workbooks folder.
 
