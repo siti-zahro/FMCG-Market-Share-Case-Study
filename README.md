@@ -101,11 +101,12 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
 5. Manually verify in the first rows of your dataset whether your calculated `Units YTD` and `Values YTD` are correct.   
    Units YTD:   
    - 11560   +   10750 = 22,310
-   - 22310   +   11020 = 33,330
-     ...   
+   - 22310   +   11020 = 33,330   
+     ...
+<br><br>
    Values YTD:   
    - 62800   +   58360 = 121,160
-   - 121160   +   59840 = 181,000
+   - 121160   +   59840 = 181,000   
      ...
 
 8. What are the YTD value sales for RedRose in 07/2018 for the central region? $452,940
