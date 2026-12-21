@@ -91,11 +91,11 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
 <br><br>
    <img width="1080" height="614" alt="{5E37B347-0EE4-43D7-9440-28AFF02CB533}" src="https://github.com/user-attachments/assets/768c9891-c0de-4b62-ac60-af7433553f70" />
 
-5. Manually verify in the first rows of your dataset whether your calculated `Units YTD` and `Values YTD` are correct.
+5. Manually verify in the first rows of your dataset whether your calculated `Units YTD` and `Values YTD` are correct.   
    Units YTD:   
    - 11560   +   10750 = 22,310
    - 22310   +   11020 = 33,330
-     ...
+     ...   
    Values YTD:   
    - 62800   +   58360 = 121,160
    - 121160   +   59840 = 181,000
@@ -132,4 +132,4 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
    <img width="889" height="612" alt="{FC2ABB20-0410-4090-B703-65859915FDEA}" src="https://github.com/user-attachments/assets/e7bddb90-2bd1-45b0-8372-4f0249764aa0" />
 
 7. Manually verify in the first rows of your dataset if your calculated `Units MAT` and `Values MAT` are correct.
-   
+   =SUM(H2:H13)-dataset_shampoo[@[Units Month]]+H14   -->   139.650 - 11.560 + 9.280 = 137.370
