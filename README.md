@@ -10,7 +10,7 @@ You are the Category Manager for the company **HealthMax**, market leader in the
 You are being asked to analyze the available market and to come with actionable insights to grow the business.
 <br><br>
 The first step of every analysis is to do a sense-check of the dataset.
-<br><br>  
+<br><br>
 Resource datasets can be downloaded from [here](https://assets.datacamp.com/production/repositories/6336/datasets/cd0be9d7a06fa0645b4ecee032bb96aacc5ecd68/Case%20Study_%20Net%20Revenue%20Management%20in%20Excel.pdf).
 
 ### INSTRUCTION
