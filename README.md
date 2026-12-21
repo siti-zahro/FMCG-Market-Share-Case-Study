@@ -133,7 +133,7 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
    `Units MAT = ____ + SUMIFS(____,____,____,____,____,F:F,[@Year]-1,G:G,">"&____)`   
    `=SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])`
    <br><br>
-   <img width="1110" height="613" alt="{1679F7BB-9F69-4439-B639-A469AFA030B1}" src="https://github.com/user-attachments/assets/8d95621b-09de-4dbb-9a48-3c65ded92929" />
+   <img width="1137" height="613" alt="{8D5173B1-86E4-43FA-9B8F-13807DD74A3B}" src="https://github.com/user-attachments/assets/0dbece40-f560-488b-bade-00860648c307" />
 
 3. Create a new column in your table and calculate the `Values MAT`.   
    `=SUMIFS(I:I,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month]) + SUMIFS(K:K,D:D,[@Brand],E:E,[@Region],F:F,[@Year]-1,G:G,">"&[@Month])`
