@@ -189,6 +189,7 @@ Your biggest competitor, FreshCo Industries, decided to stop their TV advertisem
 - Their monthly market share is 26%
 - Their YTD market share is 28%
 - Their MAT market share is 30%
+<br><br>
 Would you, assuming that everything else stayed the same, recommend your management to also switch all investments from TV advertising to digital advertising?
 Tip: understanding how the percentages change over time will help you solve this problem.
 
