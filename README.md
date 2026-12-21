@@ -1,4 +1,4 @@
-# Net Revenue Management: Case Study
+# Net Revenue Management: Case Study [ON GOING]
 Excel project by DataCamp
 
 ## Exercise 1: Investigating the dataset
