@@ -1,4 +1,4 @@
-# Net Revenue Management: Case Study [ON GOING]
+<img width="640" height="452" alt="{2E84628F-0DE3-424A-BE97-917CC1974DA4}" src="https://github.com/user-attachments/assets/86567052-0560-4e73-81da-186fa532856a" /># Net Revenue Management: Case Study [ON GOING]
 Excel project by DataCamp
 
 ## Exercise 1: Investigating the dataset
@@ -153,4 +153,21 @@ If you lost progress, close any open reports and load `1_5_market_share.xlsx` fr
 ### Instructions
 1. Create a new PivotTable to calculate the total value sales per year, per brand in a new worksheet called "Market Share".   
    As we would like to create a graph that shows an evolution over time, put your time-related data in the Rows field.
-   
+   <img width="1467" height="614" alt="{D65284FF-4328-47FE-9F80-6CEBA8A19AB3}" src="https://github.com/user-attachments/assets/5ab39172-f3db-4e99-8194-301bbc1d8c7f" />
+
+2. - Change the displayed values in your PivotTable from the total sales to the market shares per year.
+   - Sort the brands from big to small.
+   - Delete the Grand Total for the columns, as we cannot use this calculation in this exercise.
+   <br><br>
+   <img width="1365" height="465" alt="{25536A88-A55C-4866-A2A5-887ECA501DB7}" src="https://github.com/user-attachments/assets/2a2a0768-7dc5-47f2-95e7-7c0f3002be87" />
+
+3. Visualize the data by creating a line chart out of your PivotTable.
+   <br><br>
+   <img width="640" height="452" alt="{2E84628F-0DE3-424A-BE97-917CC1974DA4}" src="https://github.com/user-attachments/assets/a16cb57d-4d8d-4a76-956e-32a4137bb168" />
+
+4. - Resize your chart to better see the difference between the different top suppliers.
+   - Put the legend at the bottom of the chart.
+   - Add the title "Shampoo Brands Market Share Value Evolution" above the chart.
+   - Hide all field values on the chart.
+   <br><br>
+   <img width="796" height="592" alt="{288DCA63-AD84-4A47-8283-38B691E9D1A2}" src="https://github.com/user-attachments/assets/bc3b5320-ab7e-4ed6-841e-20e245c9a7cf" />
