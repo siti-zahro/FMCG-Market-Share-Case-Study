@@ -131,5 +131,26 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
    <br><br>
    <img width="889" height="612" alt="{FC2ABB20-0410-4090-B703-65859915FDEA}" src="https://github.com/user-attachments/assets/e7bddb90-2bd1-45b0-8372-4f0249764aa0" />
 
-7. Manually verify in the first rows of your dataset if your calculated `Units MAT` and `Values MAT` are correct.
+4. Manually verify in the first rows of your dataset if your calculated `Units MAT` and `Values MAT` are correct.
    =SUM(H2:H13)-dataset_shampoo[@[Units Month]]+H14   -->   139.650 - 11.560 + 9.280 = 137.370
+
+5. Calculate the total turnover (revenue) of the total shampoo category using a PivotTable using the MAT values you calculated.
+   Make sure you only show the latest MAT values (March 2023).   
+   Rename the new worksheet to "MAT Value Total Category".
+   <br><br>
+   <img width="229" height="129" alt="{532A9C18-4817-4A3F-A30E-FD71544F22D5}" src="https://github.com/user-attachments/assets/bead36e9-fe9e-4519-bc94-0a59dfa5eb03" />
+
+6. What is the total turnover of the total shampoo category in the latest 12 months? $98,452,906
+
+## Exercise 5: Market Share
+You just calculated the size of the total annual category, let's now try to identify the market share of the biggest players on the market.   
+We'd like to create a graph to see how our brands evolved over the years and see if there are regional differences.   
+
+You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.
+
+If you lost progress, close any open reports and load `1_5_market_share.xlsx` from the Workbooks folder.
+
+### Instructions
+1. Create a new PivotTable to calculate the total value sales per year, per brand in a new worksheet called "Market Share".   
+   As we would like to create a graph that shows an evolution over time, put your time-related data in the Rows field.
+   
