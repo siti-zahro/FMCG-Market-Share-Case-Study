@@ -2,8 +2,8 @@
 Excel project by DataCamp
 
 ## Fast Moving Consumer Goods
-In the first chapter, you will be working as a category manager for Healthmax, a FMCG company active in the shampoo business.   
-You will calculate Key Performance Indicators (KPIs) such as market share and value growth on various time dimensions such as year-to-date (YTD) and moving annual total (MAT).
+In the first chapter, I will be working as a category manager for Healthmax, a FMCG company active in the shampoo business.   
+I will calculate Key Performance Indicators (KPIs) such as market share and value growth on various time dimensions such as year-to-date (YTD) and moving annual total (MAT).
 
 ## Exercise 1: Investigating the dataset
 You are the Category Manager for the company **HealthMax**, market leader in the shampoo industry.   
@@ -12,7 +12,7 @@ You are being asked to analyze the available market and to come with actionable 
 The first step of every analysis is to do a sense-check of the dataset.
 <br><br>
 You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
-For working locally, you can download all the course datasets from [here](https://assets.datacamp.com/production/repositories/6336/datasets/cd0be9d7a06fa0645b4ecee032bb96aacc5ecd68/Case%20Study_%20Net%20Revenue%20Management%20in%20Excel.pdf).
+Resource datasets can be downloaded from [here](https://assets.datacamp.com/production/repositories/6336/datasets/cd0be9d7a06fa0645b4ecee032bb96aacc5ecd68/Case%20Study_%20Net%20Revenue%20Management%20in%20Excel.pdf).
 
 ### INSTRUCTION
 1. - Import `dataset_shampoo.csv` from the `Datasets` folder.
