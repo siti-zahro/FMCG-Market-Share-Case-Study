@@ -1,4 +1,4 @@
-# Net Revenue Management: Case Study [ON GOING]
+# Net Revenue Management: Case Study
 Excel project by DataCamp
 
 ## Fast Moving Consumer Goods
@@ -193,7 +193,7 @@ Would you, assuming that everything else stayed the same, recommend your managem
 Tip: understanding how the percentages change over time will help you solve this problem.
 
 ### Answer:   
-No, the new strategy is not working well for FreshCo Industries.
+No, the new strategy is not working well for FreshCo Industries.   
 MAT values look at values of the last 12 months, or from April 2022 to March 2023.   
 Their market share over that period is 30%, but both YTD an monthly values are lower: 28% and 26%, meaning their market share is declining.   
 It is therefore not a good idea to shift all investments to digital advertising.
