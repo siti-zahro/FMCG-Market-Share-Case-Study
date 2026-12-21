@@ -1,8 +1,7 @@
-# Net Revenue Management: Case Study
+<img width="1080" height="614" alt="{5E37B347-0EE4-43D7-9440-28AFF02CB533}" src="https://github.com/user-attachments/assets/d515b443-3e99-4a63-8577-bc35907f4c95" /><img width="1082" height="614" alt="{9FC7FA8D-C69E-415C-A81C-49EE8035B832}" src="https://github.com/user-attachments/assets/310b2220-5697-49bf-b02a-efef2f1546fa" /><img width="1082" height="614" alt="{9FC7FA8D-C69E-415C-A81C-49EE8035B832}" src="https://github.com/user-attachments/assets/1ac4ee2c-e409-4900-a5ce-dcdac51f4a37" /><img width="980" height="615" alt="{055EF361-E2FA-4D89-AD48-D16010306A7C}" src="https://github.com/user-attachments/assets/5dfe0df1-f66a-41c5-9a88-2f3a763f8023" /># Net Revenue Management: Case Study
 Excel project by DataCamp
 
-## EXERCISE 1
-### Investigating the dataset
+## Exercise 1: Investigating the dataset
 You are the Category Manager for the company **HealthMax**, market leader in the shampoo industry.   
 You are being asked to analyze the available market and to come with actionable insights to grow the business.   
 The first step of every analysis is to do a sense-check of the dataset.   
@@ -28,8 +27,7 @@ For working locally, you can download all the course datasets from [here](https:
 4. How many brands on the market are owned by HealthMax? 2
    <img width="97" height="103" alt="{F3295635-5A65-4AFA-9D3E-587B5DB76F6F}" src="https://github.com/user-attachments/assets/3fbeabaf-dd40-4bf3-b3e4-e779f4c92d44" />
 
-## EXERCISE 2
-### Year-over-year growth
+## Exercise 2: Year-over-year growth
 **HealthMax**'s management wants to know how their brands evolved over the last couple of years. Your job is to calculate the year-over-year growth per brand.   
 You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
 *If you lost progress, close any open reports and load `1_2_growth_calculations.xlsx` from the Workbooks folder.*
@@ -51,21 +49,43 @@ You can complete this exercise either on DataCamp in the in-browser Excel enviro
 4. In which year did HealthMax realize its strongest growth? 2020
    <img width="243" height="330" alt="{5CAF8B22-C84C-45F7-B084-7BF9B9028082}" src="https://github.com/user-attachments/assets/8dd69baa-ab0f-47fd-b9ad-62f0e70166d5" />
 
-## EXERCISE 3
-Year-to-Date
+## Exercise 3: Year-to-Date
 The dataset contains unit and value sales per month for all years from 2018 to 2023.   
 You would however like to look at different time periods to calculate your KPI's.   
 Let's calculate the Year-To-Date (YTD) for all the dataset points in this exercise.   
 You can complete this exercise either on DataCamp in the in-browser Excel environment or locally on your own computer if you have Excel and Copilot.   
-If you lost progress, close any open reports and load 1_3_year-to-date.xlsx from the Workbooks folder.
+*If you lost progress, close any open reports and load `1_3_year-to-date.xlsx` from the Workbooks folder.*
 
 ### INSTRUCTION
-1. Go back to the External Data tab and add a new column to the table, call it "Units YTD".
+1. Go back to the `External Data` tab and add a new column to the table, call it "Units YTD".
    <img width="979" height="640" alt="{AEC15C93-B7AA-454C-8427-A93DBCC02312}" src="https://github.com/user-attachments/assets/771e7325-3b40-4e3c-8710-c804e0b0d4a3" />
+
 2. Let's first calculate the yearly total on the most granular level: unit sales by brand by region by year.
    We'll adapt the formula to change the calculation to YTD in the next step.
-   You can calculate the YTD numbers by using a SUMIFS() function:
-   - Use Units Month as a sum range.
-   - Add the column Brand as the first criteria_range and then the first cell in the column Brand as the criterium.
-   - Repeat the previous step for the columns Region and Year.
-   
+   You can calculate the YTD numbers by using a `SUMIFS()` function:
+   - Use `Units Month` as a sum range.
+   - Add the column `Brand` as the first criteria_range and then the first cell in the column `Brand` as the criterium.
+   - Repeat the previous step for the columns `Region` and `Year`.
+   =SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year])   
+   <img width="974" height="613" alt="{37692753-6A41-4BDB-93D8-AF317FC2164F}" src="https://github.com/user-attachments/assets/0000affd-033d-43e5-bf9f-caefbfa1ac7c" />
+
+3. Add `Month` as the last criteria_range to filter for YTD numbers to the `SUMIFS()` you just created. Your final criterium should look like this: `"<="&[____]`.
+   =SUMIFS(H:H,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month])   
+   <img width="980" height="615" alt="{055EF361-E2FA-4D89-AD48-D16010306A7C}" src="https://github.com/user-attachments/assets/73757832-0610-42ec-a4ba-b2d13b420515" />
+
+4. - Create a new column in your table and calculate the `Values YTD` using again the `SUMIFS()` formula.
+   - Reformat the column into currency formatting.
+   =SUMIFS(I:I,D:D,[@Brand],E:E,[@Region],F:F,[@Year],G:G,"<="&[@Month])   
+   <img width="1080" height="614" alt="{5E37B347-0EE4-43D7-9440-28AFF02CB533}" src="https://github.com/user-attachments/assets/768c9891-c0de-4b62-ac60-af7433553f70" />
+
+5. Manually verify in the first rows of your dataset whether your calculated `Units YTD` and `Values YTD` are correct.
+   Units YTD:   
+   - 11560   +   10750 = 22,310
+   - 22310   +   11020 = 33,330
+     ...
+   Values YTD:   
+   - 62800   +   58360 = 121,160
+   - 121160   +   59840 = 181,000
+     ...
+
+6. What are the YTD value sales for RedRose in 07/2018 for the central region? $452,940
