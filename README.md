@@ -11,6 +11,7 @@ For working locally, you can download all the course datasets from [here](https:
 ### INSTRUCTION
 1. - Import dataset_shampoo.csv from the Datasets folder.
    - Rename the worksheet to "External Data".
+   <br><br>
    <img width="886" height="641" alt="{6A73C333-D8DD-4802-87AA-E84832F29BB1}" src="https://github.com/user-attachments/assets/a528e33a-b32a-4c49-b162-482bdf4b6c7c" />
 
 2. Note that every line contains the unit and value sales for a Brand, sold in a specific Region, during a specific Month and Year.   
