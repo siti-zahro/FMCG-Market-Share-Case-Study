@@ -1,7 +1,7 @@
 # FMCG Market Share: Case Study
 
 ## Fast Moving Consumer Goods
-In the first chapter, I will be working as a category manager for Healthmax, a FMCG company active in the shampoo business.   
+In this case, I will be working as a category manager for Healthmax, a FMCG company active in the shampoo business.   
 I will calculate Key Performance Indicators (KPIs) such as market share and value growth on various time dimensions such as year-to-date (YTD) and moving annual total (MAT).
 
 ## Exercise 1: Investigating the dataset
