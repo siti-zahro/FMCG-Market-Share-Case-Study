@@ -1,4 +1,4 @@
-# Net Revenue Management: Case Study
+# FMCG Market Share: Case Study
 
 ## Fast Moving Consumer Goods
 In the first chapter, I will be working as a category manager for Healthmax, a FMCG company active in the shampoo business.   
