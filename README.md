@@ -60,8 +60,6 @@ Your job is to calculate the year-over-year growth per brand.
    <img width="238" height="325" alt="{A744FEDF-4F3D-4FBE-996D-275AA445E75C}" src="https://github.com/user-attachments/assets/0a25fd98-4356-4fab-8c22-7bfb8d368c5e" />
 
 4. In which year did HealthMax realize its strongest growth? 2020
-   <br><br>
-   <img width="243" height="330" alt="{5CAF8B22-C84C-45F7-B084-7BF9B9028082}" src="https://github.com/user-attachments/assets/8dd69baa-ab0f-47fd-b9ad-62f0e70166d5" />
 
 ## Exercise 3: Year-to-Date
 The dataset contains unit and value sales per month for all years from 2018 to 2023.   
