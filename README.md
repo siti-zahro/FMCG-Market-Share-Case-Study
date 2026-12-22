@@ -53,11 +53,11 @@ Your job is to calculate the year-over-year growth per brand.
 
 2. Change the displayed values to growth numbers compared to the previous year by right-clicking the values in the PivotTable and using the *Show Values As section.*
    <br><br>
-   <img width="269" height="608" alt="{391C3010-BA53-4BAC-8028-44339F09A98D}" src="https://github.com/user-attachments/assets/0bb65b1f-9983-43fe-9b2e-4659d63f6a40" />
+   <img width="238" height="370" alt="{70EBC6EC-4FBA-46D7-B4E0-54E0F930F101}" src="https://github.com/user-attachments/assets/44fd570b-cb69-48bb-839b-994b40fdc682" />
 
 3. We only have 3 months of data for 2023, so it doesn't make sense to compare it to 2022. Hide 2023 in your pivot table.
    <br><br>
-   <img width="268" height="611" alt="{84976585-469F-4F96-A01B-002BD0880F6E}" src="https://github.com/user-attachments/assets/7c095643-20b2-4f38-888e-eb8df888e4ff" />
+   <img width="238" height="325" alt="{A744FEDF-4F3D-4FBE-996D-275AA445E75C}" src="https://github.com/user-attachments/assets/0a25fd98-4356-4fab-8c22-7bfb8d368c5e" />
 
 4. In which year did HealthMax realize its strongest growth? 2020
    <br><br>
